@@ -10,13 +10,11 @@ dist-ssr
 *.local
 
 # Editor
-.vscode/*
 !.vscode/extensions.json
 .idea
 
 # Env
-.env
-.env.local
 
 # OS
 .DS_Store
+config.bat
